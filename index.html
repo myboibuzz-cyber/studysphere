@@ -198,5 +198,5 @@ $('#q').addEventListener('focus',e=>e.target.value&&search(e.target.value));
 $('#thm').onclick=()=>{S.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';save();skin()};
 addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();$('#q').focus()}if(e.key==='Escape')$('#sr').hidden=true});
 addEventListener('hashchange',render);
-shell();if(!S.name){showWelcome()}else{render()}
+shell();if(new URLSearchParams(location.search).has('welcome')||!S.name){showWelcome()}else{render()}
 </script><footer class="seo-footer"><strong>StudySphere Student Hub</strong><p>StudySphere is a free student productivity workspace hosted on GitHub Pages. Use the study planner to organise assignments, the focus timer to structure study sessions, notes to keep learning material organised, and the habit tracker and progress dashboard to follow your study routine.</p><p>Looking for the <strong>StudySphere GitHub</strong> project? <a href="https://github.com/myboibuzz-cyber/studysphere">View the StudySphere source repository on GitHub</a>.</p></footer></body></html>
